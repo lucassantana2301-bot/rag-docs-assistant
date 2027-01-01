@@ -23,7 +23,7 @@ jobs:
         python: ['3.12', '3.15']
     steps:
       - uses: actions/checkout@v7
-      - uses: astral-sh/setup-uv@v10.4.0  # tags imutáveis desde a v8
+      - uses: astral-sh/setup-uv@v10.4.2  # tags imutáveis desde a v8
         with:
           python-version: ${{ matrix.python }}
           enable-cache: true
